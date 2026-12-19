@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">nekoclient</string>
+    <string name="widget_label">nekoclient VPN</string>
+    <string name="shortcut_connect_short">Подключить</string>
+    <string name="shortcut_connect_long">Быстрое подключение VPN</string>
+    <string name="shortcut_import_short">Импорт</string>
+    <string name="shortcut_import_long">Импорт из буфера обмена</string>
+    <string name="notification_channel_vpn">VPN-соединение</string>
+    <string name="notification_channel_vpn_desc">Постоянное уведомление о состоянии активного туннеля nekoclient</string>
+</resources>

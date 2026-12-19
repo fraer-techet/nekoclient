@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_connect"
+        android:enabled="true"
+        android:icon="@drawable/ic_neko_tile"
+        android:shortcutShortLabel="@string/shortcut_connect_short"
+        android:shortcutLongLabel="@string/shortcut_connect_long">
+        <intent
+            android:action="io.nekoclient.app.ACTION_QUICK_CONNECT"
+            android:targetPackage="io.nekoclient.app"
+            android:targetClass="io.nekoclient.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="import_clipboard"
+        android:enabled="true"
+        android:icon="@drawable/ic_neko_tile"
+        android:shortcutShortLabel="@string/shortcut_import_short"
+        android:shortcutLongLabel="@string/shortcut_import_long">
+        <intent
+            android:action="io.nekoclient.app.ACTION_IMPORT_CLIPBOARD"
+            android:targetPackage="io.nekoclient.app"
+            android:targetClass="io.nekoclient.app.MainActivity" />
+    </shortcut>
+</shortcuts>
